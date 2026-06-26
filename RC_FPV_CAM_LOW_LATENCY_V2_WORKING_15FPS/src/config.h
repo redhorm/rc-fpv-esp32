@@ -1,0 +1,37 @@
+#pragma once
+
+#include "esp_camera.h"
+
+#define FW_NAME "RC FPV CAM UDP LOW LATENCY V2"
+#define FW_VERSION "2.0.0-experimental"
+#define SERIAL_BAUD 115200
+
+#define WIFI_AP_SSID "RC_FPV_CAM"
+#define WIFI_AP_PASSWORD "12345678"
+#define WIFI_AP_CHANNEL 6
+#define WIFI_AP_MAX_CLIENTS 1
+
+#define AP_IP_1 192
+#define AP_IP_2 168
+#define AP_IP_3 4
+#define AP_IP_4 1
+
+#define RECEIVER_IP_1 192
+#define RECEIVER_IP_2 168
+#define RECEIVER_IP_3 4
+#define RECEIVER_IP_4 2
+#define UDP_PORT 5000
+
+#define FPV_PROTOCOL_UDP true
+#define DEFAULT_MODE_QQVGA false
+#define DEFAULT_FRAME_SIZE FRAMESIZE_QVGA
+#define DEFAULT_JPEG_QUALITY 20
+#define UDP_PACKET_SIZE 1200
+#define DROP_OLD_FRAMES true
+#define FRAME_QUEUE_SIZE 1
+#define ENABLE_LIGHT_OVERLAY true
+
+#define DEFAULT_XCLK_FREQ 15000000
+#define JPEG_MAX_FRAME_SIZE (64 * 1024)
+#define UDP_MAGIC 0x46505632UL
+

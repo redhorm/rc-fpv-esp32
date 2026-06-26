@@ -1,0 +1,24 @@
+1) Copia RC_FPV_RECEIVER_S3.ino e config.h in:
+
+/Users/lucatempestini/Documents/fpv camera/RC_FPV_RECEIVER_S3_V3/arduino/RC_FPV_RECEIVER_S3/
+
+2) Da Terminale:
+
+cd "/Users/lucatempestini/Documents/fpv camera/RC_FPV_RECEIVER_S3_V3"
+~/.platformio/penv/bin/pio run -t clean
+~/.platformio/penv/bin/pio run -t upload --upload-port /dev/cu.usbmodem14101
+
+3) Monitor:
+
+~/.platformio/penv/bin/pio device monitor --port /dev/cu.usbmodem14101 -b 115200
+
+4) Controlla che compaia:
+
+V31_FINAL_REVIEWED
+
+5) Test:
+
+- click breve = FAST / QUALITY
+- pressione lunga = Pit Stop Menu
+- menu DISPLAY = luminosità
+- menu DIAG = link badge e session report

@@ -1,0 +1,34 @@
+#pragma once
+
+#include "esp_camera.h"
+
+#define FW_NAME "RC FPV CAM LOW LATENCY"
+#define FW_VERSION "1.1.0"
+
+#define SERIAL_BAUD 115200
+
+#define WIFI_AP_SSID "RC_FPV_CAM"
+#define WIFI_AP_PASSWORD "12345678"
+#define WIFI_AP_CHANNEL 6
+#define WIFI_AP_MAX_CLIENTS 1
+
+#define AP_IP_1 192
+#define AP_IP_2 168
+#define AP_IP_3 4
+#define AP_IP_4 1
+
+#define CONTROL_PORT 80
+#define STREAM_PORT 81
+
+#define ENABLE_FLASH_LED true
+#define FLASH_LED_PIN 4
+#define FLASH_LED_DEFAULT false
+
+#define DEFAULT_FRAME_SIZE FRAMESIZE_QVGA
+#define DEFAULT_JPEG_QUALITY 18
+#define DEFAULT_XCLK_FREQ 15000000
+
+#define ENABLE_QQVGA_EXTREME_MODE true
+#define QQVGA_JPEG_QUALITY 20
+
+#define STATUS_UPDATE_MS 3000

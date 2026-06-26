@@ -1,0 +1,18 @@
+# Installazione file corretti
+
+Copia questi file dentro:
+
+/Users/lucatempestini/Documents/fpv camera/RC_FPV_RECEIVER_S3_V3/arduino/RC_FPV_RECEIVER_S3/
+
+Poi esegui:
+
+cd "/Users/lucatempestini/Documents/fpv camera/RC_FPV_RECEIVER_S3_V3"
+~/.platformio/penv/bin/pio run -t clean
+~/.platformio/penv/bin/pio run -t upload --upload-port /dev/cu.usbmodem14101
+~/.platformio/penv/bin/pio device monitor --port /dev/cu.usbmodem14101 -b 115200
+
+Controllo:
+grep -R "MENU_LONG_FIX_FINAL" .
+grep -R "BTN_LONG) toggleLed" .
+
+Il secondo grep non deve stampare nulla.
