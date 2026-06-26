@@ -1,0 +1,26 @@
+1) Cartella V4 Beta:
+
+/Users/lucatempestini/Documents/fpv camera/RC_FPV_RECEIVER_S3_V4_BETA/arduino/RC_FPV_RECEIVER_S3/
+
+2) Da Terminale:
+
+cd "/Users/lucatempestini/Documents/fpv camera/RC_FPV_RECEIVER_S3_V4_BETA"
+~/.platformio/penv/bin/pio run
+~/.platformio/penv/bin/pio run -t upload --upload-port /dev/cu.usbmodem14101
+
+3) Monitor:
+
+~/.platformio/penv/bin/pio device monitor --port /dev/cu.usbmodem14101 -b 115200
+
+4) Controlla che compaia:
+
+V4_FINAL_OFFROAD_LEVEL_PRO
+
+5) Test:
+
+- video parte come V3.1
+- click breve = FAST / QUALITY
+- pressione lunga = Pit Stop Menu
+- menu DIAG = link badge, session report, IMU HUD ON/OFF
+- con camera V4 e MPU6050 collegato, HUD_FULL/HUD_DEBUG mostra ANG R/P
+- senza telemetria IMU, il video continua e IMU resta off/timeout

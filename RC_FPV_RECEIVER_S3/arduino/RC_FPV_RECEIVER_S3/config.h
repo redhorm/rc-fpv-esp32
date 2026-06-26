@@ -1,0 +1,44 @@
+#pragma once
+
+#define FW_NAME "RC FPV RECEIVER S3"
+#define FW_VERSION "1.0.0"
+#define SERIAL_BAUD 115200
+
+#define WIFI_SSID "RC_FPV_CAM"
+#define WIFI_PASSWORD "12345678"
+#define WIFI_AP_CHANNEL 6
+#define STREAM_HOST "192.168.4.1"
+#define STREAM_PORT 81
+#define STREAM_PATH "/stream"
+
+// Pin verificati sul progetto ESP32-S3 + ST7789 funzionante.
+#define TFT_SCLK 12
+#define TFT_MOSI 11
+#define TFT_DC 9
+#define TFT_CS 10
+#define TFT_RST 14
+#define TFT_BL 21
+
+#define DISPLAY_WIDTH 240
+#define DISPLAY_HEIGHT 240
+#define DISPLAY_ROTATION 2
+#define DISPLAY_SPI_HZ 40000000
+
+#define JPEG_BUFFER_SIZE (64 * 1024)
+#define WIFI_CONNECT_TIMEOUT_MS 10000
+#define STREAM_CONNECT_TIMEOUT_MS 3000
+#define STREAM_READ_TIMEOUT_MS 1800
+#define RECONNECT_DELAY_MS 700
+#define STATUS_OVERLAY_HEIGHT 12
+
+#define MODE_FAST 0
+#define MODE_NORMAL 1
+#define MODE_CLEAN 2
+
+#define DEFAULT_DISPLAY_MODE MODE_NORMAL
+#define ENABLE_OVERLAY true
+#define OVERLAY_UPDATE_MS 500
+#define FRAME_QUEUE_SIZE 1
+#define JPEG_BUFFER_COUNT 2
+#define NETWORK_YIELD_BYTES 1024
+#define STREAM_TASK_PRIORITY 2

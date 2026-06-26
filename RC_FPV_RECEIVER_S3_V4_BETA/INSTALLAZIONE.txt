@@ -1,0 +1,19 @@
+RC FPV RECEIVER S3 V4 BETA - IMU TELEMETRY
+
+Build:
+
+cd "/Users/lucatempestini/Documents/fpv camera/RC_FPV_RECEIVER_S3_V4_BETA"
+~/.platformio/penv/bin/pio run
+
+Upload:
+
+~/.platformio/penv/bin/pio run -t upload --upload-port /dev/cu.usbmodem14101
+
+Boot atteso:
+
+V4_FINAL_OFFROAD_LEVEL_PRO
+
+Rollback V3.1:
+
+cd "/Users/lucatempestini/Documents/fpv camera/RC_FPV_RECEIVER_S3_V3 "
+~/.platformio/penv/bin/pio run -t upload --upload-port <receiver-port>

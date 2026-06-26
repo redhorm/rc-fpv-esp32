@@ -1,0 +1,42 @@
+#pragma once
+
+#define FW_NAME "RC FPV RECEIVER S3 UDP V2"
+#define FW_VERSION "2.0.0-experimental"
+#define SERIAL_BAUD 115200
+
+#define WIFI_SSID "RC_FPV_CAM"
+#define WIFI_PASSWORD "12345678"
+#define WIFI_AP_CHANNEL 6
+#define UDP_PORT 5000
+#define UDP_MAGIC 0x46505632UL
+
+#define FPV_PROTOCOL_UDP true
+#define DEFAULT_MODE_QQVGA false
+#define DEFAULT_FRAME_SIZE FRAMESIZE_QVGA
+#define DEFAULT_JPEG_QUALITY 20
+#define UDP_PACKET_SIZE 1200
+#define DROP_OLD_FRAMES true
+#define FRAME_QUEUE_SIZE 1
+#define ENABLE_LIGHT_OVERLAY true
+
+// Pin verificati nella V1 sul display ST7789 240x240.
+#define TFT_SCLK 12
+#define TFT_MOSI 11
+#define TFT_DC 9
+#define TFT_CS 10
+#define TFT_RST 14
+#define TFT_BL 21
+
+#define DISPLAY_WIDTH 240
+#define DISPLAY_HEIGHT 240
+#define DISPLAY_ROTATION 2
+#define DISPLAY_SPI_HZ 40000000
+
+#define JPEG_BUFFER_SIZE (64 * 1024)
+#define JPEG_BUFFER_COUNT 2
+#define WIFI_CONNECT_TIMEOUT_MS 10000
+#define RECONNECT_DELAY_MS 500
+#define FRAME_TIMEOUT_MS 250
+#define OVERLAY_UPDATE_MS 500
+#define UDP_TASK_PRIORITY 2
+
